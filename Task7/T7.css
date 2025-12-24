@@ -1,0 +1,55 @@
+body{
+    color: rgb(255, 255, 255);
+    background-color: black;
+  
+}
+
+span{
+    color: blueviolet;
+}
+
+.parent{
+    position: relative;   
+    top: 5rem;
+    left: 9rem;
+    padding: 0rem 0rem;
+    background-color: rgb(46, 9, 41);
+    width: 900px;
+    height: 400px;
+    display: flex;
+
+}
+
+.left {
+    /* display: flex;
+    justify-content: center; */
+      padding: 10px;
+
+}
+
+.div1 {
+    display: flex;
+    justify-content:space-evenly;
+    margin-top: 100px;
+}
+/* .d12,.d11{
+    display: flex;
+    justify-content:space-evenly;
+    margin: 22px;
+   
+} */
+
+
+
+.right {
+       filter:opacity(80%)
+ }
+
+.right img{
+       width: 450px;
+    height: 400px;
+
+}
+
+
+

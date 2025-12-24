@@ -1,0 +1,82 @@
+body{
+    background-color: rgba(193, 137, 192, 0.574);
+     justify-content: center;
+    align-items: center;
+}
+
+.card{
+    box-shadow: 0 4px 8px black;
+    width: 400px;
+    border-radius: 15px;
+    background-color: rgb(235, 216, 234);
+    margin: 0px 400px;
+    position: relative;
+    z-index: 2;
+    top: 50px;
+
+}
+.image{
+    /* margin: 0 auto; */
+    text-align: center;
+}
+.image img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding:20px;
+
+}
+
+
+/* .card img {
+     width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    margin: 30px 120px;
+  
+} */
+
+.n1{
+
+    margin: 0px 40px;
+}
+
+.cycle1 {
+    width: 75px;
+    height: 75px;
+    background-color: rgb(121, 66, 119);
+    margin: 0px 770px 0px ;
+    border-radius: 50%;
+    opacity: 0.8 ;
+   position: absolute;
+   
+}
+
+.cycle2 {
+    width: 75px;
+    height: 75px;
+    background-color: rgb(121, 66, 119);
+    margin: 20px 350px ;
+    border-radius: 50%;
+    opacity: 0.8 ;
+    
+    position: absolute;
+}
+
+button{
+        
+    background-color: rgb(142, 74, 164);
+    border-radius: 2px;
+   margin: 10px 160px 30px;
+
+   
+}
+
+button:hover{
+     background-color: rgb(48, 17, 80);
+     color: aliceblue;
+     font-size: large;
+  
+}
+
+
